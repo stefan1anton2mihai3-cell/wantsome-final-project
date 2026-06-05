@@ -1,0 +1,15 @@
+#run in terminal
+python -m uvicorn main:app --reload
+
+## 1.4 Interactive Docs — Swagger UI
+
+When you run a FastAPI app with a real server, it **automatically generates documentation** at two URLs:
+
+- **`http://127.0.0.1:8000/docs`** — Swagger UI (interactive: click "Try it out" to call any endpoint)
+- **`http://127.0.0.1:8000/redoc`** — ReDoc (read-only, cleaner layout)
+
+Both are generated from your type hints and docstrings — **no extra work required**.
+
+You can also get the raw OpenAPI schema at `http://127.0.0.1:8000/openapi.json`.
+
+Your API is now live at `http://127.0.0.1:8000`. We cover uvicorn fully — including production setup — in **section 1.5**.
